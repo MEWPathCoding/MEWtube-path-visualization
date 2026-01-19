@@ -2,7 +2,7 @@ MEW PathViewe
 ==============
 MEW PathViewer is an open-source application developed for the visualization, animation, and interactive inspection of G-code–defined planar and tubular printing paths in melt electrowriting (MEW). The open access publication can be found at:
 
-The code is licensed under GNU AGPLv3. Please cite if you use the software.
+This project is licensed under the MIT License. Please cite if you use the software.
 
 Principle
 ---------
